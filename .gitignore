@@ -1,0 +1,8 @@
+node_modules/
+
+# claspの設定と認証情報（スクリプトIDやトークンはリポジトリに入れない）
+.clasp.json
+.clasprc.json
+
+.env
+.DS_Store

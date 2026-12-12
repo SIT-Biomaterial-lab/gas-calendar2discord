@@ -1,0 +1,4 @@
+# GASに送るのは main.js と appsscript.json だけ
+**/**
+!main.js
+!appsscript.json
